@@ -10,3 +10,6 @@ typeset/*.pdf
 typeset/chapters_content.tex
 *.pdf
 .claude/
+
+# the finished novel ships as a PDF
+!books/no-moon-that-night/*.pdf
